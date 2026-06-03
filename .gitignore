@@ -1,0 +1,9 @@
+# Ignore compiled Java class files
+*.class
+
+# Ignore the explanation file from being pushed to the repository
+text.md
+
+# Ignore IDE or system files if created
+.DS_Store
+Thumbs.db
