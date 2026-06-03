@@ -1,42 +1,52 @@
-# ☕ Advanced Calculator - Core Java Console App
+# ☕ Advanced Calculator
 
-## 🚀 Overview
-`AdvancedCalculator.java` is a single-file Core Java console application with a polished menu interface. It supports both arithmetic and scientific calculations, stores history in an `ArrayList`, and uses object-oriented programming principles like classes, constructors, inheritance, abstraction, method overloading, and polymorphism.
+## ✨ Professional Java Console Calculator
+A polished Core Java console application that delivers both arithmetic and scientific calculations with a clean menu interface, history tracking, and reliable input validation.
 
-## 🧠 Features
-- **Arithmetic Calculator**
-  - Addition
-  - Subtraction
-  - Multiplication
-  - Division
-  - Modulus
-  - Power
-  - Square Root
-  - Percentage
-- **Scientific Calculator**
-  - Sin, Cos, Tan
-  - Cot, Sec, Cosec
-  - Log (base 10) and Natural Log
-  - Factorial
-  - Square, Cube, Cube Root
-  - Absolute Value
-  - Exponential
-  - Ceiling and Floor
-- **History Tracking**
-  - Records every calculation automatically
-  - View history in numbered format
-  - Clear history option available
-- **Input Validation**
-  - Handles invalid menu input
-  - Handles invalid numeric input
-  - Handles divide-by-zero and invalid math conditions
-- **Console UI**
-  - Result displayed in a neat box structure
-  - Uses `System.out.printf()` for aligned formatting
-  - Clean and beginner-friendly text interface
+---
 
-## 🧾 Input / Output Example
-### Example console session
+## 📌 Highlights
+- **All-in-one calculator**: arithmetic + scientific operations
+- **History management**: view and clear previous calculations
+- **Robust input validation**: avoids invalid entries and math errors
+- **Console-friendly UI**: formatted output with clear structure
+- **Single-file Java project**: easy to compile and run
+
+---
+
+## 🚀 Features
+### Arithmetic Operations
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Modulus
+- Power
+- Square root
+- Percentage
+
+### Scientific Operations
+- Sine, Cosine, Tangent
+- Cotangent, Secant, Cosecant
+- Logarithm (base 10)
+- Natural logarithm
+- Factorial
+- Square, Cube
+- Cube root
+- Absolute value
+- Exponential
+- Ceiling and Floor
+
+### User Experience
+- Automatically records every calculation
+- Displays history in numbered order
+- Clears history on demand
+- Uses `System.out.printf()` for aligned output
+- Structured result boxes for readability
+
+---
+
+## 🧾 Demo Console Flow
 ```text
 ========================================
          ADVANCED CALCULATOR
@@ -102,21 +112,32 @@ Select an option: 3
 ====================================================
 ```
 
-## 💻 Technologies Used
-- `Java SE` (Core Java)
-- `ArrayList` for history storage
-- `Scanner` for user input
-- `BigDecimal` for clean number formatting
-- `Exception Handling` for invalid input and math errors
-- `Object-Oriented Programming` concepts
+---
 
-## ▶️ Run the App
-1. Compile:
+## 🛠️ Build & Run
+1. Compile the application:
    ```bash
    javac AdvancedCalculator.java
    ```
-2. Run:
+2. Run the application:
    ```bash
    java AdvancedCalculator
    ```
+
+---
+
+## 📚 Technical Details
+- Written in **Core Java (Java SE)**
+- Uses **`ArrayList`** for storing calculation history
+- Uses **`Scanner`** for command-line input
+- Uses **`BigDecimal`** for accurate number formatting
+- Includes **exception handling** for invalid inputs and math edge cases
+- Demonstrates **OOP principles** such as constructors, abstraction, inheritance, method overloading, and polymorphism
+
+---
+
+## ✅ Notes
+- Best suited for learning Java console applications
+- Easy to extend with new operations or persistence support
+- Designed with a student-friendly interface and clean output formatting
 
